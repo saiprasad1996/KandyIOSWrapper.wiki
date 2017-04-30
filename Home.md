@@ -15,7 +15,7 @@ This library is a Wrapper for Kandy REST API for IOS which can be used to send S
 - [SwiftyJSON](https://github.com/SwiftyJSON/SwiftyJSON)
 
 ### Setting up
-For setting up please follow this page [Setup]()
+For setting up please follow this page [Setup](https://github.com/saiprasad1996/KandyIOSWrapper/wiki/Setup)
 
 ### Usage
 The library is a simple single swift file implementation using functional approach. All you need to do is to call the following function shown in the code.

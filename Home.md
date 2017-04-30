@@ -26,6 +26,17 @@ func sendSMS(domain_api_key:String,domain_secret:String,user_id:String,source:St
 
 ```
 ### Library Reference 
-`sendSMS(domain_api_key:String,domain_secret:String,user_id:String,source:String,destination:String,message:String)`
+```
+sendSMS(domain_api_key:String,domain_secret:String,user_id:String,source:String,destination:String,message:String)
+```
 This is the only function you need to call in your project code.
 Refer the following table for function parameters used and its description.
+
+| Parameter  | Description |
+| ------------- | ------------- |
+| domain_api_key  | Your API secret key  |
+| domain_secret  | Your Domain Auth Token  |
+| user_id  | Your user id for the domain  |
+| source  | Your phone number |
+| destination  | Phone number to which you want to send SMS |
+| message  | Text message (preferrable utf-8 encoded)  |

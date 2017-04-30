@@ -40,3 +40,5 @@ Refer the following table for function parameters used and its description.
 | source  | Your phone number |
 | destination  | Phone number to which you want to send SMS |
 | message  | Text message (preferrable utf-8 encoded)  |
+
+**Note** : All of the above information can be retrived from Kandy Developer account Dashboard

@@ -1,7 +1,7 @@
 ## Setup 
 This wiki page will show you how to setup your IOS project in Xcode with KandyIOS library along with dependencies.
 
-##Steps 
+## Steps 
 
 1. Download [Alamofire](https://github.com/Alamofire/Alamofire) and [SwiftyJSON](https://github.com/SwiftyJSON/SwiftyJSON) from their respective repositories.
 2. To install Alamofire follow the following steps
